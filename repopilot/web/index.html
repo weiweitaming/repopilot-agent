@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>RepoPilot</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a href="/" class="brand"><span class="mark" aria-hidden="true">R</span> RepoPilot</a>
+    <nav aria-label="工具">
+      <button type="button" id="devices-button" class="quiet">设备管理</button>
+      <a class="quiet" href="/docs">API 文档</a>
+    </nav>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>分析历史</h2>
+      <div id="history" class="history"></div>
+    </aside>
+    <main>
+      <section class="panel">
+        <h1>复现可行性分析</h1>
+        <form id="analysis-form">
+          <label class="repository">GitHub 仓库
+            <input name="repository_url" type="url" placeholder="https://github.com/owner/repo" required>
+          </label>
+          <label>目标描述（可选）
+            <textarea name="goal_text" rows="2" maxlength="300" placeholder="我想用自己的图片测试这个模型，只有一台 Mac，不打算训练。"></textarea>
+            <small>支持中文推理、评测、训练和冒烟测试。只填需求，不要粘贴密钥或私人路径。</small>
+          </label>
+          <label class="checkbox"><input name="use_intent_model" type="checkbox"> 允许本机 Ollama 读取目标描述，辅助识别目标，并根据脚本路径、文档标题或必需参数建议训练和推理入口（需确认）</label>
+          <div class="form-row">
+            <label>分支、标签或 commit
+              <input name="ref" placeholder="默认分支">
+            </label>
+            <label>复现目标
+              <select name="goal">
+                <option value="">按描述识别（默认推理）</option>
+                <option value="smoke">最低运行验证</option>
+                <option value="inference">模型推理</option>
+                <option value="evaluation">模型评测</option>
+                <option value="training">完整训练</option>
+              </select>
+            </label>
+          </div>
+          <label id="media-goal">推理输入
+            <select name="input_kind">
+              <option value="">不限类型</option>
+              <option value="image">图片文件</option>
+              <option value="video">视频文件</option>
+            </select>
+          </label>
+          <label class="checkbox"><input name="single_process" type="checkbox"> 仅评估单进程入口</label>
+          <details>
+            <summary>可选复核清单</summary>
+            <label>阶段资源清单 JSON<textarea name="requirements" rows="3"></textarea></label>
+            <label>本机产物清单 JSON<textarea name="artifact_inventory" rows="3"></textarea></label>
+          </details>
+          <div class="actions">
+            <label class="checkbox"><input name="inspect_local" type="checkbox" checked> 刷新本机检测</label>
+            <button type="submit" class="primary">开始分析</button>
+          </div>
+        </form>
+        <p id="form-status" role="status" hidden></p>
+      </section>
+      <section class="panel" aria-labelledby="local-title">
+        <div class="task-header">
+          <h2 id="local-title">本机环境</h2>
+          <button type="button" id="refresh-home-local">重新检测</button>
+        </div>
+        <div id="home-local"><p class="muted">正在读取本机设备清单…</p></div>
+        <p id="home-device-status" role="status" hidden></p>
+      </section>
+      <section id="task" aria-live="polite"></section>
+    </main>
+  </div>
+  <dialog id="device-dialog">
+    <div class="dialog-header">
+      <h2>设备管理</h2>
+      <form method="dialog"><button type="submit" class="quiet" aria-label="关闭">关闭</button></form>
+    </div>
+    <div class="actions">
+      <button type="button" id="refresh-local">刷新本机</button>
+      <a href="/api/probe" target="_blank" rel="noopener">查看 Linux 只读探针</a>
+    </div>
+    <div id="saved-devices"></div>
+    <form id="device-form">
+      <div class="form-row">
+        <label>设备 ID<input name="device_id" required pattern="[A-Za-z0-9][A-Za-z0-9_.\-]{0,63}" placeholder="lab-01"></label>
+        <label>类型<select name="device_type"><option value="ssh">SSH</option><option value="web_terminal">网页终端</option><option value="remote">远程</option></select></label>
+      </div>
+      <label>探针输出<textarea name="output" required rows="5" placeholder="粘贴设备 JSON 或含 BEGIN 和 END 标记的完整输出"></textarea></label>
+      <button type="submit" class="primary">保存设备</button>
+    </form>
+    <p id="device-status" role="status" hidden></p>
+  </dialog>
+</body>
+</html>

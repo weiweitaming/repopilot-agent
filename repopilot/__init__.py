@@ -1,0 +1,1 @@
+"""RepoPilot static repository analysis."""

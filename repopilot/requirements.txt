@@ -1,0 +1,8 @@
+pydantic>=2,<3
+packaging
+PyYAML>=6,<7
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+langgraph>=1.2,<2
+langgraph-checkpoint-sqlite>=3,<4
+langsmith>=0.4,<1

@@ -1,0 +1,2379 @@
+{
+  "cuda": {
+    "schema_version": "0.5",
+    "repository_url": "https://example.invalid/offline/static_path",
+    "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+    "target_stages": [
+      "command:README.md:6"
+    ],
+    "artifact_device": "fixture",
+    "skipped_stages": [],
+    "artifact_load_validation": "not_run",
+    "remaining_dag": {
+      "schema_version": "0.2",
+      "repository_url": "https://example.invalid/offline/static_path",
+      "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+      "stages": [
+        {
+          "stage_id": "command:README.md:6",
+          "kind": "inference",
+          "entrypoint": "infer.py",
+          "discovery": "documented_command",
+          "command": "python infer.py --checkpoint model.pt --input-file sample.txt",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 6,
+            "line_end": 6,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          },
+          "inputs": [
+            {
+              "path": "model.pt",
+              "option": "--checkpoint",
+              "evidence": {
+                "path": "README.md",
+                "line_start": 6,
+                "line_end": 6,
+                "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+              }
+            },
+            {
+              "path": "sample.txt",
+              "option": "--input-file",
+              "evidence": {
+                "path": "README.md",
+                "line_start": 6,
+                "line_end": 6,
+                "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+              }
+            }
+          ],
+          "outputs": [],
+          "resource_evidence": []
+        }
+      ],
+      "dependencies": [],
+      "unassigned_resource_evidence": [
+        {
+          "kind": "weights",
+          "value": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 4,
+            "line_end": 4,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L4"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "weights",
+          "value": "python infer.py --checkpoint model.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 6,
+            "line_end": 6,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "weights",
+          "value": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 7,
+            "line_end": 7,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L7"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "weights",
+          "value": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 8,
+            "line_end": 8,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L8"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "software",
+          "value": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 8,
+            "line_end": 8,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L8"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "software",
+          "value": "torch.zeros(1).cuda()",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 6,
+            "line_end": 6,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "    torch.zeros(1).cuda()",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L6"
+          },
+          "section": null
+        },
+        {
+          "kind": "weights",
+          "value": "parser.add_argument(\"--checkpoint\")",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 9,
+            "line_end": 9,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "parser.add_argument(\"--checkpoint\")",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L9"
+          },
+          "section": null
+        },
+        {
+          "kind": "hardware",
+          "value": "parser.add_argument(\"--device\", default=\"cpu\")",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 11,
+            "line_end": 11,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "parser.add_argument(\"--device\", default=\"cpu\")",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L11"
+          },
+          "section": null
+        },
+        {
+          "kind": "weights",
+          "value": "model = torch.load(args.checkpoint, map_location=args.device, weights_only=True)",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 14,
+            "line_end": 14,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "model = torch.load(args.checkpoint, map_location=args.device, weights_only=True)",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L14"
+          },
+          "section": null
+        }
+      ],
+      "warnings": []
+    },
+    "stage_requirements": [
+      {
+        "stage_id": "command:README.md:6",
+        "requirements": [
+          {
+            "metric": "software_version",
+            "basis": "declared_requirement",
+            "evidence": {
+              "path": "pyproject.toml",
+              "line_start": 5,
+              "line_end": 5,
+              "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+              "text": "dependencies = [\"torch>=2.0\"]",
+              "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L5"
+            },
+            "minimum": null,
+            "vendor": null,
+            "software": "pytorch",
+            "specifier": ">=2.0"
+          },
+          {
+            "metric": "software_version",
+            "basis": "declared_requirement",
+            "evidence": {
+              "path": "pyproject.toml",
+              "line_start": 4,
+              "line_end": 4,
+              "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+              "text": "requires-python = \">=3.10\"",
+              "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+            },
+            "minimum": null,
+            "vendor": null,
+            "software": "python",
+            "specifier": ">=3.10"
+          }
+        ],
+        "reference_evidence": [],
+        "coverage_evidence": {
+          "path": "README.md",
+          "line_start": 4,
+          "line_end": 4,
+          "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+          "text": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+          "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L4"
+        }
+      }
+    ],
+    "devices": [
+      {
+        "outcome": "supported",
+        "startup_validation": "not_run",
+        "target_validation": "not_run",
+        "device_id": "fixture",
+        "observed_at": null,
+        "stages": [
+          {
+            "outcome": "supported",
+            "startup_validation": "not_run",
+            "target_validation": "not_run",
+            "stage_id": "command:README.md:6",
+            "checks": [
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.pytorch",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "torch",
+                "status": "met",
+                "detail": "启动路径无条件导入 torch",
+                "verification_hint": null,
+                "observed": "True",
+                "requirements": [],
+                "evidence": {
+                  "path": "runner.py",
+                  "line_start": 1,
+                  "line_end": 1,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "import torch",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/runner.py#L1"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.cuda",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "cuda",
+                "status": "met",
+                "detail": "选定路径要求 PyTorch 后端 cuda",
+                "verification_hint": null,
+                "observed": "True",
+                "requirements": [],
+                "evidence": {
+                  "path": "runner.py",
+                  "line_start": 10,
+                  "line_end": 10,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "    model.cuda()",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/runner.py#L10"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.software.pytorch",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "pytorch",
+                "status": "met",
+                "detail": "Installed version meets the constraint",
+                "verification_hint": null,
+                "observed": "2.5.0",
+                "requirements": [
+                  {
+                    "metric": "software_version",
+                    "basis": "declared_requirement",
+                    "evidence": {
+                      "path": "pyproject.toml",
+                      "line_start": 5,
+                      "line_end": 5,
+                      "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                      "text": "dependencies = [\"torch>=2.0\"]",
+                      "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L5"
+                    },
+                    "minimum": null,
+                    "vendor": null,
+                    "software": "pytorch",
+                    "specifier": ">=2.0"
+                  }
+                ],
+                "evidence": {
+                  "path": "pyproject.toml",
+                  "line_start": 5,
+                  "line_end": 5,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "dependencies = [\"torch>=2.0\"]",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L5"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.software.python",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "python",
+                "status": "met",
+                "detail": "Installed version meets the constraint",
+                "verification_hint": null,
+                "observed": "3.12.2",
+                "requirements": [
+                  {
+                    "metric": "software_version",
+                    "basis": "declared_requirement",
+                    "evidence": {
+                      "path": "pyproject.toml",
+                      "line_start": 4,
+                      "line_end": 4,
+                      "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                      "text": "requires-python = \">=3.10\"",
+                      "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+                    },
+                    "minimum": null,
+                    "vendor": null,
+                    "software": "python",
+                    "specifier": ">=3.10"
+                  }
+                ],
+                "evidence": {
+                  "path": "pyproject.toml",
+                  "line_start": 4,
+                  "line_end": 4,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "requires-python = \">=3.10\"",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": "仅检查文件和兼容性摘要，未尝试加载或验证模型输出",
+                "device_evidence": null,
+                "artifact_evidence": {
+                  "consumer": "command:README.md:6",
+                  "input_path": "model.pt",
+                  "status": "verified",
+                  "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                  "evidence": {
+                    "path": "README.md",
+                    "line_start": 6,
+                    "line_end": 6,
+                    "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                    "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                    "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+                  },
+                  "pin": {
+                    "consumer": "command:README.md:6",
+                    "input_path": "model.pt",
+                    "sha256": "a4f5b3988f5f3548adbf5a24b75144daa31f6fd890654a24efc7d3a9093fa3f2",
+                    "compatibility_source": "Offline fixture placeholder"
+                  },
+                  "observed_sha256": "a4f5b3988f5f3548adbf5a24b75144daa31f6fd890654a24efc7d3a9093fa3f2",
+                  "size_bytes": 32
+                },
+                "category": "artifact",
+                "field": "model.pt",
+                "status": "met",
+                "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                "verification_hint": null,
+                "observed": "verified",
+                "requirements": [],
+                "evidence": {
+                  "path": "README.md",
+                  "line_start": 6,
+                  "line_end": 6,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": "仅检查文件和兼容性摘要，未尝试加载或验证模型输出",
+                "device_evidence": null,
+                "artifact_evidence": {
+                  "consumer": "command:README.md:6",
+                  "input_path": "sample.txt",
+                  "status": "verified",
+                  "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                  "evidence": {
+                    "path": "README.md",
+                    "line_start": 6,
+                    "line_end": 6,
+                    "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                    "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                    "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+                  },
+                  "pin": {
+                    "consumer": "command:README.md:6",
+                    "input_path": "sample.txt",
+                    "sha256": "04b8216b6d5e80d4b0f573ee75cc6de2614623c44cb5eba7a5106cf6abd07f14",
+                    "compatibility_source": "Offline fixture placeholder"
+                  },
+                  "observed_sha256": "04b8216b6d5e80d4b0f573ee75cc6de2614623c44cb5eba7a5106cf6abd07f14",
+                  "size_bytes": 15
+                },
+                "category": "artifact",
+                "field": "sample.txt",
+                "status": "met",
+                "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                "verification_hint": null,
+                "observed": "verified",
+                "requirements": [],
+                "evidence": {
+                  "path": "README.md",
+                  "line_start": 6,
+                  "line_end": 6,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": null,
+                "artifact_evidence": null,
+                "category": "coverage",
+                "field": "stage_requirements",
+                "status": "met",
+                "detail": "A reviewed requirement list covers this stage",
+                "verification_hint": null,
+                "observed": null,
+                "requirements": [],
+                "evidence": {
+                  "path": "README.md",
+                  "line_start": 4,
+                  "line_end": 4,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L4"
+                }
+              }
+            ],
+            "static_verdict": "可进入验证"
+          }
+        ],
+        "repository_checks": [
+          {
+            "required": true,
+            "bypass": "not_established",
+            "porting_suggestion": null,
+            "cost": "未量化",
+            "known_issue": null,
+            "device_evidence": null,
+            "artifact_evidence": null,
+            "category": "software",
+            "field": "python",
+            "status": "met",
+            "detail": "Installed version meets the constraint",
+            "verification_hint": null,
+            "observed": "3.12.2",
+            "requirements": [
+              {
+                "metric": "software_version",
+                "basis": "declared_requirement",
+                "evidence": {
+                  "path": "pyproject.toml",
+                  "line_start": 4,
+                  "line_end": 4,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "requires-python = \">=3.10\"",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+                },
+                "minimum": null,
+                "vendor": null,
+                "software": "python",
+                "specifier": ">=3.10"
+              }
+            ],
+            "evidence": null
+          }
+        ],
+        "static_verdict": "可进入验证"
+      }
+    ]
+  },
+  "mps": {
+    "schema_version": "0.5",
+    "repository_url": "https://example.invalid/offline/static_path",
+    "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+    "target_stages": [
+      "command:README.md:6"
+    ],
+    "artifact_device": "fixture",
+    "skipped_stages": [],
+    "artifact_load_validation": "not_run",
+    "remaining_dag": {
+      "schema_version": "0.2",
+      "repository_url": "https://example.invalid/offline/static_path",
+      "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+      "stages": [
+        {
+          "stage_id": "command:README.md:6",
+          "kind": "inference",
+          "entrypoint": "infer.py",
+          "discovery": "documented_command",
+          "command": "python infer.py --checkpoint model.pt --input-file sample.txt",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 6,
+            "line_end": 6,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          },
+          "inputs": [
+            {
+              "path": "model.pt",
+              "option": "--checkpoint",
+              "evidence": {
+                "path": "README.md",
+                "line_start": 6,
+                "line_end": 6,
+                "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+              }
+            },
+            {
+              "path": "sample.txt",
+              "option": "--input-file",
+              "evidence": {
+                "path": "README.md",
+                "line_start": 6,
+                "line_end": 6,
+                "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+              }
+            }
+          ],
+          "outputs": [],
+          "resource_evidence": []
+        }
+      ],
+      "dependencies": [],
+      "unassigned_resource_evidence": [
+        {
+          "kind": "weights",
+          "value": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 4,
+            "line_end": 4,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L4"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "weights",
+          "value": "python infer.py --checkpoint model.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 6,
+            "line_end": 6,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "weights",
+          "value": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 7,
+            "line_end": 7,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L7"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "weights",
+          "value": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 8,
+            "line_end": 8,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L8"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "software",
+          "value": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 8,
+            "line_end": 8,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L8"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "software",
+          "value": "torch.zeros(1).cuda()",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 6,
+            "line_end": 6,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "    torch.zeros(1).cuda()",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L6"
+          },
+          "section": null
+        },
+        {
+          "kind": "weights",
+          "value": "parser.add_argument(\"--checkpoint\")",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 9,
+            "line_end": 9,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "parser.add_argument(\"--checkpoint\")",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L9"
+          },
+          "section": null
+        },
+        {
+          "kind": "hardware",
+          "value": "parser.add_argument(\"--device\", default=\"cpu\")",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 11,
+            "line_end": 11,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "parser.add_argument(\"--device\", default=\"cpu\")",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L11"
+          },
+          "section": null
+        },
+        {
+          "kind": "weights",
+          "value": "model = torch.load(args.checkpoint, map_location=args.device, weights_only=True)",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 14,
+            "line_end": 14,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "model = torch.load(args.checkpoint, map_location=args.device, weights_only=True)",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L14"
+          },
+          "section": null
+        }
+      ],
+      "warnings": []
+    },
+    "stage_requirements": [
+      {
+        "stage_id": "command:README.md:6",
+        "requirements": [
+          {
+            "metric": "software_version",
+            "basis": "declared_requirement",
+            "evidence": {
+              "path": "pyproject.toml",
+              "line_start": 5,
+              "line_end": 5,
+              "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+              "text": "dependencies = [\"torch>=2.0\"]",
+              "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L5"
+            },
+            "minimum": null,
+            "vendor": null,
+            "software": "pytorch",
+            "specifier": ">=2.0"
+          },
+          {
+            "metric": "software_version",
+            "basis": "declared_requirement",
+            "evidence": {
+              "path": "pyproject.toml",
+              "line_start": 4,
+              "line_end": 4,
+              "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+              "text": "requires-python = \">=3.10\"",
+              "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+            },
+            "minimum": null,
+            "vendor": null,
+            "software": "python",
+            "specifier": ">=3.10"
+          }
+        ],
+        "reference_evidence": [],
+        "coverage_evidence": {
+          "path": "README.md",
+          "line_start": 4,
+          "line_end": 4,
+          "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+          "text": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+          "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L4"
+        }
+      }
+    ],
+    "devices": [
+      {
+        "outcome": "software_missing",
+        "startup_validation": "not_run",
+        "target_validation": "not_run",
+        "device_id": "fixture",
+        "observed_at": null,
+        "stages": [
+          {
+            "outcome": "software_missing",
+            "startup_validation": "not_run",
+            "target_validation": "not_run",
+            "stage_id": "command:README.md:6",
+            "checks": [
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.pytorch",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "torch",
+                "status": "met",
+                "detail": "启动路径无条件导入 torch",
+                "verification_hint": null,
+                "observed": "True",
+                "requirements": [],
+                "evidence": {
+                  "path": "runner.py",
+                  "line_start": 1,
+                  "line_end": 1,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "import torch",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/runner.py#L1"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": "未经验证的移植建议：评估改用 MPS，不能直接替代强制 CUDA 调用",
+                "cost": "需修改设备选择、检查算子兼容性并重新验证结果",
+                "known_issue": "选定路径要求 PyTorch 后端 cuda",
+                "device_evidence": "device.cuda",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "cuda",
+                "status": "unmet",
+                "detail": "选定路径要求 PyTorch 后端 cuda",
+                "verification_hint": null,
+                "observed": "False",
+                "requirements": [],
+                "evidence": {
+                  "path": "runner.py",
+                  "line_start": 10,
+                  "line_end": 10,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "    model.cuda()",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/runner.py#L10"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.software.pytorch",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "pytorch",
+                "status": "met",
+                "detail": "Installed version meets the constraint",
+                "verification_hint": null,
+                "observed": "2.5.0",
+                "requirements": [
+                  {
+                    "metric": "software_version",
+                    "basis": "declared_requirement",
+                    "evidence": {
+                      "path": "pyproject.toml",
+                      "line_start": 5,
+                      "line_end": 5,
+                      "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                      "text": "dependencies = [\"torch>=2.0\"]",
+                      "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L5"
+                    },
+                    "minimum": null,
+                    "vendor": null,
+                    "software": "pytorch",
+                    "specifier": ">=2.0"
+                  }
+                ],
+                "evidence": {
+                  "path": "pyproject.toml",
+                  "line_start": 5,
+                  "line_end": 5,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "dependencies = [\"torch>=2.0\"]",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L5"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.software.python",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "python",
+                "status": "met",
+                "detail": "Installed version meets the constraint",
+                "verification_hint": null,
+                "observed": "3.12.2",
+                "requirements": [
+                  {
+                    "metric": "software_version",
+                    "basis": "declared_requirement",
+                    "evidence": {
+                      "path": "pyproject.toml",
+                      "line_start": 4,
+                      "line_end": 4,
+                      "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                      "text": "requires-python = \">=3.10\"",
+                      "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+                    },
+                    "minimum": null,
+                    "vendor": null,
+                    "software": "python",
+                    "specifier": ">=3.10"
+                  }
+                ],
+                "evidence": {
+                  "path": "pyproject.toml",
+                  "line_start": 4,
+                  "line_end": 4,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "requires-python = \">=3.10\"",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": "仅检查文件和兼容性摘要，未尝试加载或验证模型输出",
+                "device_evidence": null,
+                "artifact_evidence": {
+                  "consumer": "command:README.md:6",
+                  "input_path": "model.pt",
+                  "status": "verified",
+                  "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                  "evidence": {
+                    "path": "README.md",
+                    "line_start": 6,
+                    "line_end": 6,
+                    "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                    "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                    "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+                  },
+                  "pin": {
+                    "consumer": "command:README.md:6",
+                    "input_path": "model.pt",
+                    "sha256": "a4f5b3988f5f3548adbf5a24b75144daa31f6fd890654a24efc7d3a9093fa3f2",
+                    "compatibility_source": "Offline fixture placeholder"
+                  },
+                  "observed_sha256": "a4f5b3988f5f3548adbf5a24b75144daa31f6fd890654a24efc7d3a9093fa3f2",
+                  "size_bytes": 32
+                },
+                "category": "artifact",
+                "field": "model.pt",
+                "status": "met",
+                "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                "verification_hint": null,
+                "observed": "verified",
+                "requirements": [],
+                "evidence": {
+                  "path": "README.md",
+                  "line_start": 6,
+                  "line_end": 6,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": "仅检查文件和兼容性摘要，未尝试加载或验证模型输出",
+                "device_evidence": null,
+                "artifact_evidence": {
+                  "consumer": "command:README.md:6",
+                  "input_path": "sample.txt",
+                  "status": "verified",
+                  "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                  "evidence": {
+                    "path": "README.md",
+                    "line_start": 6,
+                    "line_end": 6,
+                    "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                    "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                    "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+                  },
+                  "pin": {
+                    "consumer": "command:README.md:6",
+                    "input_path": "sample.txt",
+                    "sha256": "04b8216b6d5e80d4b0f573ee75cc6de2614623c44cb5eba7a5106cf6abd07f14",
+                    "compatibility_source": "Offline fixture placeholder"
+                  },
+                  "observed_sha256": "04b8216b6d5e80d4b0f573ee75cc6de2614623c44cb5eba7a5106cf6abd07f14",
+                  "size_bytes": 15
+                },
+                "category": "artifact",
+                "field": "sample.txt",
+                "status": "met",
+                "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                "verification_hint": null,
+                "observed": "verified",
+                "requirements": [],
+                "evidence": {
+                  "path": "README.md",
+                  "line_start": 6,
+                  "line_end": 6,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": null,
+                "artifact_evidence": null,
+                "category": "coverage",
+                "field": "stage_requirements",
+                "status": "met",
+                "detail": "A reviewed requirement list covers this stage",
+                "verification_hint": null,
+                "observed": null,
+                "requirements": [],
+                "evidence": {
+                  "path": "README.md",
+                  "line_start": 4,
+                  "line_end": 4,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L4"
+                }
+              }
+            ],
+            "static_verdict": "当前设备或资源下这条路径阻塞"
+          }
+        ],
+        "repository_checks": [
+          {
+            "required": true,
+            "bypass": "not_established",
+            "porting_suggestion": null,
+            "cost": "未量化",
+            "known_issue": null,
+            "device_evidence": null,
+            "artifact_evidence": null,
+            "category": "software",
+            "field": "python",
+            "status": "met",
+            "detail": "Installed version meets the constraint",
+            "verification_hint": null,
+            "observed": "3.12.2",
+            "requirements": [
+              {
+                "metric": "software_version",
+                "basis": "declared_requirement",
+                "evidence": {
+                  "path": "pyproject.toml",
+                  "line_start": 4,
+                  "line_end": 4,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "requires-python = \">=3.10\"",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+                },
+                "minimum": null,
+                "vendor": null,
+                "software": "python",
+                "specifier": ">=3.10"
+              }
+            ],
+            "evidence": null
+          }
+        ],
+        "static_verdict": "当前设备或资源下这条路径阻塞"
+      }
+    ]
+  },
+  "unknown_weight": {
+    "schema_version": "0.5",
+    "repository_url": "https://example.invalid/offline/static_path",
+    "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+    "target_stages": [
+      "command:README.md:6"
+    ],
+    "artifact_device": "fixture",
+    "skipped_stages": [],
+    "artifact_load_validation": "not_run",
+    "remaining_dag": {
+      "schema_version": "0.2",
+      "repository_url": "https://example.invalid/offline/static_path",
+      "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+      "stages": [
+        {
+          "stage_id": "command:README.md:6",
+          "kind": "inference",
+          "entrypoint": "infer.py",
+          "discovery": "documented_command",
+          "command": "python infer.py --checkpoint model.pt --input-file sample.txt",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 6,
+            "line_end": 6,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          },
+          "inputs": [
+            {
+              "path": "model.pt",
+              "option": "--checkpoint",
+              "evidence": {
+                "path": "README.md",
+                "line_start": 6,
+                "line_end": 6,
+                "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+              }
+            },
+            {
+              "path": "sample.txt",
+              "option": "--input-file",
+              "evidence": {
+                "path": "README.md",
+                "line_start": 6,
+                "line_end": 6,
+                "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+              }
+            }
+          ],
+          "outputs": [],
+          "resource_evidence": []
+        }
+      ],
+      "dependencies": [],
+      "unassigned_resource_evidence": [
+        {
+          "kind": "weights",
+          "value": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 4,
+            "line_end": 4,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L4"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "weights",
+          "value": "python infer.py --checkpoint model.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 6,
+            "line_end": 6,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "weights",
+          "value": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 7,
+            "line_end": 7,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L7"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "weights",
+          "value": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 8,
+            "line_end": 8,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L8"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "software",
+          "value": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 8,
+            "line_end": 8,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L8"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "software",
+          "value": "torch.zeros(1).cuda()",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 6,
+            "line_end": 6,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "    torch.zeros(1).cuda()",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L6"
+          },
+          "section": null
+        },
+        {
+          "kind": "weights",
+          "value": "parser.add_argument(\"--checkpoint\")",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 9,
+            "line_end": 9,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "parser.add_argument(\"--checkpoint\")",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L9"
+          },
+          "section": null
+        },
+        {
+          "kind": "hardware",
+          "value": "parser.add_argument(\"--device\", default=\"cpu\")",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 11,
+            "line_end": 11,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "parser.add_argument(\"--device\", default=\"cpu\")",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L11"
+          },
+          "section": null
+        },
+        {
+          "kind": "weights",
+          "value": "model = torch.load(args.checkpoint, map_location=args.device, weights_only=True)",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 14,
+            "line_end": 14,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "model = torch.load(args.checkpoint, map_location=args.device, weights_only=True)",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L14"
+          },
+          "section": null
+        }
+      ],
+      "warnings": []
+    },
+    "stage_requirements": [
+      {
+        "stage_id": "command:README.md:6",
+        "requirements": [
+          {
+            "metric": "software_version",
+            "basis": "declared_requirement",
+            "evidence": {
+              "path": "pyproject.toml",
+              "line_start": 5,
+              "line_end": 5,
+              "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+              "text": "dependencies = [\"torch>=2.0\"]",
+              "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L5"
+            },
+            "minimum": null,
+            "vendor": null,
+            "software": "pytorch",
+            "specifier": ">=2.0"
+          },
+          {
+            "metric": "software_version",
+            "basis": "declared_requirement",
+            "evidence": {
+              "path": "pyproject.toml",
+              "line_start": 4,
+              "line_end": 4,
+              "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+              "text": "requires-python = \">=3.10\"",
+              "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+            },
+            "minimum": null,
+            "vendor": null,
+            "software": "python",
+            "specifier": ">=3.10"
+          }
+        ],
+        "reference_evidence": [],
+        "coverage_evidence": {
+          "path": "README.md",
+          "line_start": 4,
+          "line_end": 4,
+          "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+          "text": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+          "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L4"
+        }
+      }
+    ],
+    "devices": [
+      {
+        "outcome": "unknown",
+        "startup_validation": "not_run",
+        "target_validation": "not_run",
+        "device_id": "fixture",
+        "observed_at": null,
+        "stages": [
+          {
+            "outcome": "unknown",
+            "startup_validation": "not_run",
+            "target_validation": "not_run",
+            "stage_id": "command:README.md:6",
+            "checks": [
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.pytorch",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "torch",
+                "status": "met",
+                "detail": "启动路径无条件导入 torch",
+                "verification_hint": null,
+                "observed": "True",
+                "requirements": [],
+                "evidence": {
+                  "path": "runner.py",
+                  "line_start": 1,
+                  "line_end": 1,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "import torch",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/runner.py#L1"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.cuda",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "cuda",
+                "status": "met",
+                "detail": "选定路径要求 PyTorch 后端 cuda",
+                "verification_hint": null,
+                "observed": "True",
+                "requirements": [],
+                "evidence": {
+                  "path": "runner.py",
+                  "line_start": 10,
+                  "line_end": 10,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "    model.cuda()",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/runner.py#L10"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.software.pytorch",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "pytorch",
+                "status": "met",
+                "detail": "Installed version meets the constraint",
+                "verification_hint": null,
+                "observed": "2.5.0",
+                "requirements": [
+                  {
+                    "metric": "software_version",
+                    "basis": "declared_requirement",
+                    "evidence": {
+                      "path": "pyproject.toml",
+                      "line_start": 5,
+                      "line_end": 5,
+                      "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                      "text": "dependencies = [\"torch>=2.0\"]",
+                      "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L5"
+                    },
+                    "minimum": null,
+                    "vendor": null,
+                    "software": "pytorch",
+                    "specifier": ">=2.0"
+                  }
+                ],
+                "evidence": {
+                  "path": "pyproject.toml",
+                  "line_start": 5,
+                  "line_end": 5,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "dependencies = [\"torch>=2.0\"]",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L5"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.software.python",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "python",
+                "status": "met",
+                "detail": "Installed version meets the constraint",
+                "verification_hint": null,
+                "observed": "3.12.2",
+                "requirements": [
+                  {
+                    "metric": "software_version",
+                    "basis": "declared_requirement",
+                    "evidence": {
+                      "path": "pyproject.toml",
+                      "line_start": 4,
+                      "line_end": 4,
+                      "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                      "text": "requires-python = \">=3.10\"",
+                      "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+                    },
+                    "minimum": null,
+                    "vendor": null,
+                    "software": "python",
+                    "specifier": ">=3.10"
+                  }
+                ],
+                "evidence": {
+                  "path": "pyproject.toml",
+                  "line_start": 4,
+                  "line_end": 4,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "requires-python = \">=3.10\"",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": "仅检查文件和兼容性摘要，未尝试加载或验证模型输出",
+                "device_evidence": null,
+                "artifact_evidence": {
+                  "consumer": "command:README.md:6",
+                  "input_path": "model.pt",
+                  "status": "unverified",
+                  "detail": "File exists without a compatibility pin",
+                  "evidence": {
+                    "path": "README.md",
+                    "line_start": 6,
+                    "line_end": 6,
+                    "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                    "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                    "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+                  },
+                  "pin": null,
+                  "observed_sha256": null,
+                  "size_bytes": 32
+                },
+                "category": "artifact",
+                "field": "model.pt",
+                "status": "unknown",
+                "detail": "File exists without a compatibility pin",
+                "verification_hint": null,
+                "observed": "unverified",
+                "requirements": [],
+                "evidence": {
+                  "path": "README.md",
+                  "line_start": 6,
+                  "line_end": 6,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": "仅检查文件和兼容性摘要，未尝试加载或验证模型输出",
+                "device_evidence": null,
+                "artifact_evidence": {
+                  "consumer": "command:README.md:6",
+                  "input_path": "sample.txt",
+                  "status": "verified",
+                  "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                  "evidence": {
+                    "path": "README.md",
+                    "line_start": 6,
+                    "line_end": 6,
+                    "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                    "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                    "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+                  },
+                  "pin": {
+                    "consumer": "command:README.md:6",
+                    "input_path": "sample.txt",
+                    "sha256": "04b8216b6d5e80d4b0f573ee75cc6de2614623c44cb5eba7a5106cf6abd07f14",
+                    "compatibility_source": "Offline fixture placeholder"
+                  },
+                  "observed_sha256": "04b8216b6d5e80d4b0f573ee75cc6de2614623c44cb5eba7a5106cf6abd07f14",
+                  "size_bytes": 15
+                },
+                "category": "artifact",
+                "field": "sample.txt",
+                "status": "met",
+                "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                "verification_hint": null,
+                "observed": "verified",
+                "requirements": [],
+                "evidence": {
+                  "path": "README.md",
+                  "line_start": 6,
+                  "line_end": 6,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": null,
+                "artifact_evidence": null,
+                "category": "coverage",
+                "field": "stage_requirements",
+                "status": "met",
+                "detail": "A reviewed requirement list covers this stage",
+                "verification_hint": null,
+                "observed": null,
+                "requirements": [],
+                "evidence": {
+                  "path": "README.md",
+                  "line_start": 4,
+                  "line_end": 4,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L4"
+                }
+              }
+            ],
+            "static_verdict": "待确认"
+          }
+        ],
+        "repository_checks": [
+          {
+            "required": true,
+            "bypass": "not_established",
+            "porting_suggestion": null,
+            "cost": "未量化",
+            "known_issue": null,
+            "device_evidence": null,
+            "artifact_evidence": null,
+            "category": "software",
+            "field": "python",
+            "status": "met",
+            "detail": "Installed version meets the constraint",
+            "verification_hint": null,
+            "observed": "3.12.2",
+            "requirements": [
+              {
+                "metric": "software_version",
+                "basis": "declared_requirement",
+                "evidence": {
+                  "path": "pyproject.toml",
+                  "line_start": 4,
+                  "line_end": 4,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "requires-python = \">=3.10\"",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+                },
+                "minimum": null,
+                "vendor": null,
+                "software": "python",
+                "specifier": ">=3.10"
+              }
+            ],
+            "evidence": null
+          }
+        ],
+        "static_verdict": "待确认"
+      }
+    ]
+  },
+  "training_pruned": {
+    "schema_version": "0.5",
+    "repository_url": "https://example.invalid/offline/static_path",
+    "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+    "target_stages": [
+      "command:README.md:7"
+    ],
+    "artifact_device": "fixture",
+    "skipped_stages": [
+      "command:README.md:2"
+    ],
+    "artifact_load_validation": "not_run",
+    "remaining_dag": {
+      "schema_version": "0.2",
+      "repository_url": "https://example.invalid/offline/static_path",
+      "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+      "stages": [
+        {
+          "stage_id": "command:README.md:7",
+          "kind": "inference",
+          "entrypoint": "predict.py",
+          "discovery": "documented_command",
+          "command": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 7,
+            "line_end": 7,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L7"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          },
+          "inputs": [
+            {
+              "path": "trained.pt",
+              "option": "--checkpoint",
+              "evidence": {
+                "path": "README.md",
+                "line_start": 7,
+                "line_end": 7,
+                "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                "text": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+                "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L7"
+              }
+            },
+            {
+              "path": "sample.txt",
+              "option": "--input-file",
+              "evidence": {
+                "path": "README.md",
+                "line_start": 7,
+                "line_end": 7,
+                "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                "text": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+                "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L7"
+              }
+            }
+          ],
+          "outputs": [],
+          "resource_evidence": []
+        }
+      ],
+      "dependencies": [],
+      "unassigned_resource_evidence": [
+        {
+          "kind": "weights",
+          "value": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 4,
+            "line_end": 4,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L4"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "weights",
+          "value": "python infer.py --checkpoint model.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 6,
+            "line_end": 6,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python infer.py --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L6"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "weights",
+          "value": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 7,
+            "line_end": 7,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L7"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "weights",
+          "value": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 8,
+            "line_end": 8,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L8"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "software",
+          "value": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+          "scope": "readme",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "README.md",
+            "line_start": 8,
+            "line_end": 8,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "python predict.py --device cuda --checkpoint model.pt --input-file sample.txt",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L8"
+          },
+          "section": {
+            "path": "README.md",
+            "line_start": 3,
+            "line_end": 3,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "## Inference",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L3"
+          }
+        },
+        {
+          "kind": "software",
+          "value": "torch.zeros(1).cuda()",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 6,
+            "line_end": 6,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "    torch.zeros(1).cuda()",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L6"
+          },
+          "section": null
+        },
+        {
+          "kind": "weights",
+          "value": "parser.add_argument(\"--checkpoint\")",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 9,
+            "line_end": 9,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "parser.add_argument(\"--checkpoint\")",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L9"
+          },
+          "section": null
+        },
+        {
+          "kind": "hardware",
+          "value": "parser.add_argument(\"--device\", default=\"cpu\")",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 11,
+            "line_end": 11,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "parser.add_argument(\"--device\", default=\"cpu\")",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L11"
+          },
+          "section": null
+        },
+        {
+          "kind": "weights",
+          "value": "model = torch.load(args.checkpoint, map_location=args.device, weights_only=True)",
+          "scope": "script",
+          "basis": "mention",
+          "verification": "static_only",
+          "evidence": {
+            "path": "predict.py",
+            "line_start": 14,
+            "line_end": 14,
+            "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+            "text": "model = torch.load(args.checkpoint, map_location=args.device, weights_only=True)",
+            "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L14"
+          },
+          "section": null
+        }
+      ],
+      "warnings": []
+    },
+    "stage_requirements": [
+      {
+        "stage_id": "command:README.md:7",
+        "requirements": [
+          {
+            "metric": "software_version",
+            "basis": "declared_requirement",
+            "evidence": {
+              "path": "pyproject.toml",
+              "line_start": 5,
+              "line_end": 5,
+              "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+              "text": "dependencies = [\"torch>=2.0\"]",
+              "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L5"
+            },
+            "minimum": null,
+            "vendor": null,
+            "software": "pytorch",
+            "specifier": ">=2.0"
+          },
+          {
+            "metric": "software_version",
+            "basis": "declared_requirement",
+            "evidence": {
+              "path": "pyproject.toml",
+              "line_start": 4,
+              "line_end": 4,
+              "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+              "text": "requires-python = \">=3.10\"",
+              "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+            },
+            "minimum": null,
+            "vendor": null,
+            "software": "python",
+            "specifier": ">=3.10"
+          }
+        ],
+        "reference_evidence": [],
+        "coverage_evidence": {
+          "path": "README.md",
+          "line_start": 4,
+          "line_end": 4,
+          "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+          "text": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+          "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L4"
+        }
+      }
+    ],
+    "devices": [
+      {
+        "outcome": "supported",
+        "startup_validation": "not_run",
+        "target_validation": "not_run",
+        "device_id": "fixture",
+        "observed_at": null,
+        "stages": [
+          {
+            "outcome": "supported",
+            "startup_validation": "not_run",
+            "target_validation": "not_run",
+            "stage_id": "command:README.md:7",
+            "checks": [
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.pytorch",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "torch",
+                "status": "met",
+                "detail": "启动路径无条件导入 torch",
+                "verification_hint": null,
+                "observed": "True",
+                "requirements": [],
+                "evidence": {
+                  "path": "predict.py",
+                  "line_start": 2,
+                  "line_end": 2,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "import torch",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/predict.py#L2"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.software.pytorch",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "pytorch",
+                "status": "met",
+                "detail": "Installed version meets the constraint",
+                "verification_hint": null,
+                "observed": "2.5.0",
+                "requirements": [
+                  {
+                    "metric": "software_version",
+                    "basis": "declared_requirement",
+                    "evidence": {
+                      "path": "pyproject.toml",
+                      "line_start": 5,
+                      "line_end": 5,
+                      "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                      "text": "dependencies = [\"torch>=2.0\"]",
+                      "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L5"
+                    },
+                    "minimum": null,
+                    "vendor": null,
+                    "software": "pytorch",
+                    "specifier": ">=2.0"
+                  }
+                ],
+                "evidence": {
+                  "path": "pyproject.toml",
+                  "line_start": 5,
+                  "line_end": 5,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "dependencies = [\"torch>=2.0\"]",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L5"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": "device.software.python",
+                "artifact_evidence": null,
+                "category": "software",
+                "field": "python",
+                "status": "met",
+                "detail": "Installed version meets the constraint",
+                "verification_hint": null,
+                "observed": "3.12.2",
+                "requirements": [
+                  {
+                    "metric": "software_version",
+                    "basis": "declared_requirement",
+                    "evidence": {
+                      "path": "pyproject.toml",
+                      "line_start": 4,
+                      "line_end": 4,
+                      "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                      "text": "requires-python = \">=3.10\"",
+                      "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+                    },
+                    "minimum": null,
+                    "vendor": null,
+                    "software": "python",
+                    "specifier": ">=3.10"
+                  }
+                ],
+                "evidence": {
+                  "path": "pyproject.toml",
+                  "line_start": 4,
+                  "line_end": 4,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "requires-python = \">=3.10\"",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "verified_input",
+                "porting_suggestion": null,
+                "cost": "复用已校验文件，跳过对应上游阶段，仍需加载验证",
+                "known_issue": "仅检查文件和兼容性摘要，未尝试加载或验证模型输出",
+                "device_evidence": null,
+                "artifact_evidence": {
+                  "consumer": "command:README.md:7",
+                  "input_path": "trained.pt",
+                  "status": "verified",
+                  "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                  "evidence": {
+                    "path": "README.md",
+                    "line_start": 7,
+                    "line_end": 7,
+                    "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                    "text": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+                    "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L7"
+                  },
+                  "pin": {
+                    "consumer": "command:README.md:7",
+                    "input_path": "trained.pt",
+                    "sha256": "a4f5b3988f5f3548adbf5a24b75144daa31f6fd890654a24efc7d3a9093fa3f2",
+                    "compatibility_source": "Offline fixture placeholder"
+                  },
+                  "observed_sha256": "a4f5b3988f5f3548adbf5a24b75144daa31f6fd890654a24efc7d3a9093fa3f2",
+                  "size_bytes": 32
+                },
+                "category": "artifact",
+                "field": "trained.pt",
+                "status": "met",
+                "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                "verification_hint": null,
+                "observed": "verified",
+                "requirements": [],
+                "evidence": {
+                  "path": "README.md",
+                  "line_start": 7,
+                  "line_end": 7,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L7"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": "仅检查文件和兼容性摘要，未尝试加载或验证模型输出",
+                "device_evidence": null,
+                "artifact_evidence": {
+                  "consumer": "command:README.md:7",
+                  "input_path": "sample.txt",
+                  "status": "verified",
+                  "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                  "evidence": {
+                    "path": "README.md",
+                    "line_start": 7,
+                    "line_end": 7,
+                    "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                    "text": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+                    "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L7"
+                  },
+                  "pin": {
+                    "consumer": "command:README.md:7",
+                    "input_path": "sample.txt",
+                    "sha256": "04b8216b6d5e80d4b0f573ee75cc6de2614623c44cb5eba7a5106cf6abd07f14",
+                    "compatibility_source": "Offline fixture placeholder"
+                  },
+                  "observed_sha256": "04b8216b6d5e80d4b0f573ee75cc6de2614623c44cb5eba7a5106cf6abd07f14",
+                  "size_bytes": 15
+                },
+                "category": "artifact",
+                "field": "sample.txt",
+                "status": "met",
+                "detail": "Local file SHA-256 matches the compatibility pin for this input",
+                "verification_hint": null,
+                "observed": "verified",
+                "requirements": [],
+                "evidence": {
+                  "path": "README.md",
+                  "line_start": 7,
+                  "line_end": 7,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "python predict.py --checkpoint trained.pt --input-file sample.txt",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L7"
+                }
+              },
+              {
+                "required": true,
+                "bypass": "not_established",
+                "porting_suggestion": null,
+                "cost": "未量化",
+                "known_issue": null,
+                "device_evidence": null,
+                "artifact_evidence": null,
+                "category": "coverage",
+                "field": "stage_requirements",
+                "status": "met",
+                "detail": "A reviewed requirement list covers this stage",
+                "verification_hint": null,
+                "observed": null,
+                "requirements": [],
+                "evidence": {
+                  "path": "README.md",
+                  "line_start": 4,
+                  "line_end": 4,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "Reviewed scope: Python and Torch versions, startup imports, device, checkpoint and sample.",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/README.md#L4"
+                }
+              }
+            ],
+            "static_verdict": "可进入验证"
+          }
+        ],
+        "repository_checks": [
+          {
+            "required": true,
+            "bypass": "not_established",
+            "porting_suggestion": null,
+            "cost": "未量化",
+            "known_issue": null,
+            "device_evidence": null,
+            "artifact_evidence": null,
+            "category": "software",
+            "field": "python",
+            "status": "met",
+            "detail": "Installed version meets the constraint",
+            "verification_hint": null,
+            "observed": "3.12.2",
+            "requirements": [
+              {
+                "metric": "software_version",
+                "basis": "declared_requirement",
+                "evidence": {
+                  "path": "pyproject.toml",
+                  "line_start": 4,
+                  "line_end": 4,
+                  "commit": "e55b1e4665857042bc9e18bfab2f2d92dde4aabf",
+                  "text": "requires-python = \">=3.10\"",
+                  "url": "https://example.invalid/offline/static_path/blob/e55b1e4665857042bc9e18bfab2f2d92dde4aabf/pyproject.toml#L4"
+                },
+                "minimum": null,
+                "vendor": null,
+                "software": "python",
+                "specifier": ">=3.10"
+              }
+            ],
+            "evidence": null
+          }
+        ],
+        "static_verdict": "可进入验证"
+      }
+    ]
+  }
+}
