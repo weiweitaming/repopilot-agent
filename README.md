@@ -26,6 +26,41 @@ python3 -m venv .venv
 
 打开 [本地页面](http://127.0.0.1:8002) 或 [API 文档](http://127.0.0.1:8002/docs)。基础静态检查可独立运行，已配置本机 Ollama 时可启用模型辅助选择入口。请在可信的 RepoPilot 工作目录运行，避免从目标仓库导入模块。
 
+## 示例一 · 离线对比四种复现条件
+
+在仓库根目录先安装测试依赖。安装完成后，样例可离线扫描本地代码、识别阶段依赖并检查占位文件，无需 GPU 或真实模型权重。
+
+```bash
+.venv/bin/python -m pip install -r requirements-dev.txt
+PYTHONPATH=. .venv/bin/python -B tests/test_static_path.py | .venv/bin/python -c '
+import json, sys
+for name, report in json.load(sys.stdin).items():
+    device = report["devices"][0]
+    print(name, device["static_verdict"], "跳过阶段", device["skipped_stages"])
+'
+```
+
+| 样例 | 静态结果 | 原因 |
+|---|---|---|
+| `cuda` | 可进入验证 | 模拟设备支持 CUDA，输入与必要条件已有证据 |
+| `mps` | 当前路径阻塞 | 换成仅支持 MPS 的设备，[runner.py 第 10 行](tests/fixtures/static_path/source/runner.py#L10) 仍强制调用 `model.cuda()` |
+| `unknown_weight` | 待确认 | 同一个推理入口有权重文件，但缺少兼容性依据 |
+| `training_pruned` | 可进入验证 | 改选 [predict.py 路径](tests/fixtures/static_path/source/README.md#L7)，已有经核验的训练产物，跳过生成它的训练阶段 |
+
+最后一行的 `command:README.md:2` 对应[训练命令](tests/fixtures/static_path/source/README.md#L2)。跳过训练只适用于当前设备和该条路径，样例没有实际加载权重。
+
+## 示例二 · 在网页里检查 VideoMAE 预训练
+
+打开本地页面，填入以下内容，勾选“刷新本机检测”和“仅评估单进程入口”。若出现入口选择，选择 `run_mae_pretraining.py`。
+
+| 输入项 | 示例值 |
+|---|---|
+| 仓库 | `https://github.com/MCG-NJU/VideoMAE` |
+| 分支或提交 | `14ef8d856287c94ef1f985fe30f958eb4ec2c55d` |
+| 目标描述 | 我想训练一个用掩码重建视频的自监督预训练模型 |
+
+**如何核对结果**　[预训练入口第 94 行](https://github.com/MCG-NJU/VideoMAE/blob/14ef8d856287c94ef1f985fe30f958eb4ec2c55d/run_mae_pretraining.py#L94) 默认使用 CUDA。若本机快照显示 CUDA 不可用，这条默认路径会阻塞。请同时核对选中的脚本，分类微调对应另一条路径。
+
 ## 如何理解结果
 
 | 静态结论 | 含义 |
